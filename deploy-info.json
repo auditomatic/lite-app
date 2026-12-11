@@ -1,12 +1,12 @@
 {
   "app": "auditomatic-lite",
   "sourceRepository": "auditomatic/auditomatic-lite",
-  "sourceSha": "13e6616e226f5c803344dea9420a7e41979bbf15",
+  "sourceSha": "4c01d5182a38ea2aa2a9e55e43e085bad066d017",
   "sourceRef": "main",
   "targetRepository": "auditomatic/lite-app",
   "targetDomain": "lite.auditomatic.org",
-  "runId": "40348809763",
+  "runId": "48847988551",
   "runAttempt": "1",
   "deployAttempt": 1,
-  "deployedAt": "2026-10-26T15:25:50Z"
+  "deployedAt": "2026-12-11T18:32:18Z"
 }
